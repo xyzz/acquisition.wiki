@@ -1,0 +1,1 @@
+If you are having a problem with aquisition there are some general steps you can take to resolve a number of common issues.  If you try all these things and are still having problems please read ['Filing a bug'](Filing-a-bug) on how to write a good problem report.
