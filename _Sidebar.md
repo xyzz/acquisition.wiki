@@ -3,3 +3,4 @@
    * [Auto-Online](Auto-Online)
 * Troubleshooting
    * [First-Steps](First-Steps)
+   * [Filing-a-bug](Filing-a-bug)
