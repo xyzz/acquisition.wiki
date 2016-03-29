@@ -2,4 +2,4 @@
 * Features
    * [Auto-Online](Auto-Online)
 * Troubleshooting
-   * Reset
+   * [First-Steps](First-Steps)
