@@ -9,6 +9,10 @@ What you want to do is search for issues related to your own.  It's possible tha
 
 You should then have a list of 'open' and 'closed' issues related to your problem.  Look through these threads and see if you can solve your problem based on the information from these other threads.
 
+# Pending Character Renames
+
+If you have any in-game pending character renames that can cause acquisition problems so please complete the rename process.
+
 # Clear your aquisition preferences
 There are a number of possible issues that could be related to a corrupted aquisition database.  If you can afford to 'lose' your pricing information and you're prepared to re-setup aquisition there is a reasonbly good chance this might fix your problem.
 
