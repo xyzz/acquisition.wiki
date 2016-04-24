@@ -1,6 +1,6 @@
 If you are having a problem with aquisition there are some general steps you can take to resolve a number of common issues.  If you try all these things and are still having problems please read [filing a bug](Filing-a-bug) on how to write a good problem report.
 
-# Search for existing problem reports that are similar to yours
+## Search for existing problem reports that are similar to yours
 It's fairly likely that someone else has had a similar problem as yours.  There may be 'open' or 'closed' threads that are applicable to your problem.  Go to the [issues](https://github.com/xyzz/acquisition/issues) page and inspect the search box next to the 'Filters' drop down.  You'll notice by default that there are two active filters:
 * is:issue 
 * is:open 
@@ -9,19 +9,19 @@ What you want to do is search for issues related to your own.  It's possible tha
 
 You should then have a list of 'open' and 'closed' issues related to your problem.  Look through these threads and see if you can solve your problem based on the information from these other threads.
 
-# Pending Character Renames
+## Pending Character Renames
 
 If you have any in-game pending character renames that can cause acquisition problems so please complete the rename process.
 
-# Turn in on/off again
+## Turn in on/off again
 Restart your computer and see if the problem persists.
 
-# Refresh your credentials
+## Refresh your credentials
 By default aquisition will cache your credentials allowing you to login without repeatedly entering your username/password.  However, it seems that in some cases your credential information can get out of date or corrupted such that you can login but will have issues within the took with website related accesses.
 
 To refresh your credentials login specifically using your username/password and see if website related access problems persist.
 
-# Backup or clear your aquisition preferences
+## Backup or clear your aquisition preferences
 There are a number of possible issues that could be related to a corrupted aquisition database.  If you can afford to 'lose' your pricing information and you're prepared to re-setup aquisition there is a reasonbly good chance this might fix your problem.
 
 Acquisition preferences are stored in %localappdata%\acquisition
