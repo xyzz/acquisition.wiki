@@ -5,7 +5,7 @@ Acquisition uses 'crashfix' to try to capture a number of different types of fai
 If you would like to report an issue just click on 'New Issue' on the [issues](https://github.com/xyzz/acquisition/issues) page.
 
 Here is a list of important information to include in the bug report
-1. Include the aquisition version number (such as 0.5e)
-1. Indicate whether the problem is intermittent or happens all the time
-1. Try to clearly indicate how the problem can be reproduced if it is reproducable
-1. Take screenshots of error messages, dialogs or strange behavior and include as part of the issue report
+   1 Include the aquisition version number (such as 0.5e)
+   1 Indicate whether the problem is intermittent or happens all the time
+   1 Try to clearly indicate how the problem can be reproduced if it is reproducable
+   1 Take screenshots of error messages, dialogs or strange behavior and include as part of the issue report
