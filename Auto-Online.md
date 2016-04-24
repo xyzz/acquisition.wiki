@@ -9,4 +9,4 @@ If neither of those are true then you need to set up 'Auto-Online' in Acquisitio
 There is already an existing reddit thread that goes into the details of how to use this feature in Acquisition and I won't repeat the information here:
    * https://www.reddit.com/r/pathofexile/comments/3xyrx1/guide_trading_with_acquisition_if_youre_not_on/
 
-One thing to note however - Acquisition will look for a running POE process and will *NOT* mark you as online if it is actively running.
+One thing to note however - Acquisition will look for a running POE process and will *NOT* mark you as online if it is actively running. 
