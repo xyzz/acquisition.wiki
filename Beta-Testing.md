@@ -3,7 +3,7 @@
 Thanks for willing to participate in the Beta.  There are a few basic things you should do to be able to participate most effectively.
 
 1. Register for a [Github Account](https://github.com/join) if you don't already have one, this is required if you wish to report issues.
-2. Make sure to back up your settings before testing (see Stability section).
+2. Make sure to back up your settings before testing (see Stability section).  Beta builds use the same preference location as the release version so do not attempt to deal use relese/beta versions at the same time.
 
 ## Issue Reporting
 
@@ -18,3 +18,5 @@ Specifically related to beta testing you should be sure to do the following:
 Beta releases are expected to have some bugs.  It's possibly that you could lose pricing information or otherwise end up with a corrupted database or settings.  It's recommended that you back up your full acquisition folder before installing and testing the beta versions.
 
 To locate and backup your acquisition preferences see [this section](https://github.com/xyzz/acquisition/wiki/First-Steps#backup-or-clear-your-aquisition-preferences).
+
+Once you've backed up your preferences you should be able to uninstall the beta, copy the old preference dir to the original location and install the latest release version if you need to go back.
