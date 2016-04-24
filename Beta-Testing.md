@@ -1,10 +1,10 @@
-# Getting Started
+## Getting Started
 
 Thanks for willing to participate in the Beta.  There are a few basic things you should do to be able to participate most effectively.
 
 1. Register for a [Github Account](https://github.com/join) if you don't already have one
 
-# Issue Reporting
+## Issue Reporting
 
 For an overview of what a good bug report looks like see [Filing a bug](Filing-a-bug).
 
