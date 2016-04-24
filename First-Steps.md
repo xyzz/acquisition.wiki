@@ -26,4 +26,4 @@ There are a number of possible issues that could be related to a corrupted aquis
 
 Acquisition preferences are stored in %localappdata%\acquisition
 
-You can start a 'cmd' shell and run 'cd %localappdata%\acquisition' to get there and find the full path.  To reset simply delete or rename this directory.  If you want to only reset db information for one league see [#276](https://github.com/xyzz/acquisition/issues/276).
+You can start a 'cmd' shell and run 'cd %localappdata%\acquisition' to get there and find the full path.  To reset simply delete or rename this directory.  If you want to only reset db information for one league see [#276](https://github.com/xyzz/acquisition/issues/276). 
