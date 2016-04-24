@@ -2,12 +2,12 @@
 
 Thanks for willing to participate in the Beta.  There are a few basic things you should do to be able to participate most effectively.
 
-1. Register for a [Github Account](https://github.com/join) if you don't already have one
+1. Register for a [Github Account](https://github.com/join) if you don't already have one, this is required if you wish to report issues.
 2. Make sure to back up your settings before testing (see Stability section).
 
 ## Issue Reporting
 
-For an overview of what a good bug report looks like see [Filing a bug](Filing-a-bug).  As indicated on that page if you report the issue using crashfix there is no need to file a separate github issue.
+For an overview of what a good bug report looks like see [filing a bug](Filing-a-bug).  As indicated on that page if you report the issue using crashfix there is no need to file a separate github issue.
 
 Specifically related to beta testing you should be sure to do the following:
 
