@@ -21,7 +21,7 @@ By default aquisition will cache your credentials allowing you to login without 
 
 To refresh your credentials login specifically using your username/password and see if website related access problems persist.
 
-# Clear your aquisition preferences
+# Backup or clear your aquisition preferences
 There are a number of possible issues that could be related to a corrupted aquisition database.  If you can afford to 'lose' your pricing information and you're prepared to re-setup aquisition there is a reasonbly good chance this might fix your problem.
 
 Acquisition preferences are stored in %localappdata%\acquisition
