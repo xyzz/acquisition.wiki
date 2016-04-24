@@ -13,6 +13,14 @@ You should then have a list of 'open' and 'closed' issues related to your proble
 
 If you have any in-game pending character renames that can cause acquisition problems so please complete the rename process.
 
+# Turn in on/off again
+Restart your computer and see if the problem persists.
+
+# Refresh your credentials
+By default aquisition will cache your credentials allowing you to login without repeatedly entering your username/password.  However, it seems that in some cases your credential information can get out of date or corrupted such that you can login but will have issues within the took with website related accesses.
+
+To refresh your credentials login specifically using your username/password and see if website related access problems persist.
+
 # Clear your aquisition preferences
 There are a number of possible issues that could be related to a corrupted aquisition database.  If you can afford to 'lose' your pricing information and you're prepared to re-setup aquisition there is a reasonbly good chance this might fix your problem.
 
