@@ -1,4 +1,4 @@
-If you are having a problem with aquisition there are some general steps you can take to resolve a number of common issues.  If you try all these things and are still having problems please read ['Filing a bug'](Filing-a-bug) on how to write a good problem report.
+If you are having a problem with aquisition there are some general steps you can take to resolve a number of common issues.  If you try all these things and are still having problems please read [filing a bug](Filing-a-bug) on how to write a good problem report.
 
 # Search for existing problem reports that are similar to yours
 It's fairly likely that someone else has had a similar problem as yours.  There may be 'open' or 'closed' threads that are applicable to your problem.  Go to the [issues](https://github.com/xyzz/acquisition/issues) page and inspect the search box next to the 'Filters' drop down.  You'll notice by default that there are two active filters:
