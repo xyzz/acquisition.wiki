@@ -4,3 +4,4 @@
 * Troubleshooting
    * [First Steps](First-Steps)
    * [Filing a bug](Filing-a-bug)
+* [Beta Testing] (Beta-Testing)
