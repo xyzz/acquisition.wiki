@@ -19,4 +19,9 @@ Beta releases are expected to have some bugs.  It's possibly that you could lose
 
 To locate and backup your acquisition preferences see [this section](https://github.com/xyzz/acquisition/wiki/First-Steps#backup-or-clear-your-aquisition-preferences).
 
-Once you've backed up your preferences you should be able to uninstall the beta, copy the old preference dir to the original location and install the latest release version if you need to go back.
+## Reverting to Release
+If you need to revert to the last released version (and backed up your preferences) just do the following:
+
+1. Uninstall the beta
+2. Restore your preferences from your backup
+3. Install last release version
