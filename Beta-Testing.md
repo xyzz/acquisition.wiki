@@ -17,4 +17,4 @@ Specifically related to beta testing you should be sure to do the following:
 
 Beta releases are expected to have some bugs.  It's possibly that you could lose pricing information or otherwise end up with a corrupted database or settings.  It's recommended that you back up your full acquisition folder before installing and testing the beta versions.
 
-To locate and backup your acquisition preferences see [this section](https://github.com/xyzz/acquisition/wiki/First-Steps#clear-your-aquisition-preferences).
+To locate and backup your acquisition preferences see [this section](https://github.com/xyzz/acquisition/wiki/First-Steps#backup-or-clear-your-aquisition-preferences).
