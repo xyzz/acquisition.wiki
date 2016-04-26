@@ -21,6 +21,11 @@ By default aquisition will cache your credentials allowing you to login without 
 
 To refresh your credentials login specifically using your username/password and see if website related access problems persist.
 
+## Check your Shop Template
+If you're having issues sending shop make sure you didn't incorrectly modify or clear the 'Shop' -> 'Shop Template..' field.  The default contents for this field should just be:
+
+`[Items]`
+
 ## Backup or clear your aquisition preferences
 There are a number of possible issues that could be related to a corrupted aquisition database.  If you can afford to 'lose' your pricing information and you're prepared to re-setup aquisition there is a reasonably good chance this might fix your problem.
 
