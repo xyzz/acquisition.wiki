@@ -3,7 +3,7 @@
 Thanks for willing to participate in the Beta.  There are a few basic things you should do to be able to participate most effectively.
 
 1. Register for a [Github Account](https://github.com/join) if you don't already have one, this is required if you wish to report issues.
-2. Make sure to back up your settings before testing (see Stability section).  Beta builds use the same preference location as the release version so do not attempt to deal use relese/beta versions at the same time.
+2. Make sure to back up your settings before testing (see Stability section).  Beta builds use the same preference location as the release version so do not attempt to use release/beta versions at the same time.
 
 ## Issue Reporting
 
