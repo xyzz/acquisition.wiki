@@ -8,8 +8,11 @@ There are multiple methods that poe.trade uses to detect that a user is online.
 
 If you don't have a public stash tab you need to setup 'Auto-Online' in Acquisition.
 
-A few other notes:
+*A few other notes*
    * When you see the green 'online' notification in aquisition it can still take a few minutes for poe.trade to notice your online status.  So give it at least 5 minutes to notice.
+
+*Known Bugs*
+   * Does not work currently with steam streaming client
 
 There is already an existing reddit thread that goes into the details of how to use this feature in Acquisition and I won't repeat the information here:
    * https://www.reddit.com/r/pathofexile/comments/3xyrx1/guide_trading_with_acquisition_if_youre_not_on/
