@@ -10,7 +10,7 @@ What you want to do is search for issues related to your own.  It's possible tha
 You should then have a list of 'open' and 'closed' issues related to your problem.  Look through these threads and see if you can solve your problem based on the information from these other threads.
 
 ## Auto-Online
-For Auto-Online issues see [Auto-Online](Auto-Online).
+For Auto-Online issues see [Auto-Online](Auto-Online).  Note that the feature won't work if you aren't logged into the game or if you are using steam streaming client.  Also note that it can take up to five minutes for poe.trade to actually notice your online status so even though you may see green 'online' in acquistion there is some delay until you are noticed.  Normally this takes around 1 minute.
 
 ## Pending Character Renames
 
