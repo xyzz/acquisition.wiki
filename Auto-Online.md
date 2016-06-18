@@ -5,7 +5,6 @@ There are multiple methods that poe.trade uses to detect that a user is online.
    * So basically this detection isn't that reliable
 1. You have at least one premium stash tab set to 'public'
    * poe.trade can detect your online status normally within a minute
-   * It's recommended to invest in at least one enhanced stash tab and set to 'public' as this is the most accurate way to represent yourself as online.
 
 If you don't have a public stash tab you need to setup 'Auto-Online' in Acquisition.
 
