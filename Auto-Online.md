@@ -1,10 +1,13 @@
-There are multiple methods that poe.trade uses to detect that a user is online.  If any of the following are true you do not need to depend on Acquisition's 'Auto-Online' feature:
+There are multiple methods that poe.trade uses to detect that a user is online.
 
-1. Your character is on the ladder for the specific league you're playing
+1. The character your currently playing is on the ladder for the specific league you're playing
+   * Currently this API is rate limited so it can take up to an hour to actually detect you are online
+   * So basically this detection isn't that reliable
 1. You have at least one premium stash tab set to 'public'
-   * There is a private GGG api to detect online status of users for this case
+   * poe.trade can detect your online status normally within a minute
+   * It's recommended to invest in at least one enhanced stash tab and set to 'public' as this is the most accurate way to represent yourself as online.
 
-If neither of those are true then you need to set up 'Auto-Online' in Acquisition.
+If you don't have a public stash tab you need to setup 'Auto-Online' in Acquisition.
 
 There is already an existing reddit thread that goes into the details of how to use this feature in Acquisition and I won't repeat the information here:
    * https://www.reddit.com/r/pathofexile/comments/3xyrx1/guide_trading_with_acquisition_if_youre_not_on/
