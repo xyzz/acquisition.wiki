@@ -29,7 +29,7 @@ If you're having issues sending shop make sure you didn't incorrectly modify or 
 
 `[Items]`
 
-## Check your forumn shop thread entry
+## Check your forum shop thread entry
 Currently this dialog allows invalid entries.  The only legal values are digits, spaces and commas to seprate thread ID's.  If you pasted in the whole URL you'll get 'Cannot extract CRLF token' errors.
 
 ## Backup or clear your aquisition preferences
