@@ -10,6 +10,8 @@ If you don't have a public stash tab you need to setup 'Auto-Online' in Acquisit
 
 *A few other notes*
    * When you see the green 'online' notification in aquisition it can still take a few minutes for poe.trade to notice your online status.  So give it at least 5 minutes to notice.
+   * Make sure you're contrul URL is using the latest address http://control.poe.xyz.is/...
+      * If you don't currently use that re-request you're control ID from in game
 
 *Known Bugs*
    * Does not work currently with steam streaming client
