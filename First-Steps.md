@@ -12,6 +12,10 @@ You should then have a list of 'open' and 'closed' issues related to your proble
 ## Auto-Online
 For Auto-Online issues see [Auto-Online](Auto-Online).  Note that the feature won't work if you aren't logged into the game or if you are using steam streaming client.  Also note that it can take up to five minutes for poe.trade to actually notice your online status so even though you may see green 'online' in acquistion there is some delay until you are noticed.  Normally this takes around 1 minute.
 
+## Items not showing up on POE trade
+
+See the [POE Shop Indexer](https://www.pathofexile.com/forum/view-thread/109153/page/1#p1089989) thread.
+
 ## Pending Character Renames
 
 If you have any in-game pending character renames that can cause acquisition problems so please complete the rename process.
